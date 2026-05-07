@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Matplotlib & cache (generated at runtime)
+.mplconfig/
+.cache/
+
+# Tests (lokal saja, tidak di-push ke repo)
+test_main.py
+.pytest_cache/
+
+# Byte-compiled
+*.pyc

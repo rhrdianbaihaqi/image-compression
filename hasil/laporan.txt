@@ -1,0 +1,59 @@
+
+============================================================
+1. HUFFMAN ENCODING
+============================================================
+Data asli               : AAAAAAABCCCCCCDDEEEEE
+Frekuensi karakter      : {'A': 7, 'B': 1, 'C': 6, 'D': 2, 'E': 5}
+Kode Huffman            : {'B': '000', 'D': '001', 'E': '01', 'C': '10', 'A': '11'}
+Hasil encoded           : 111111111111110001010101010100010010101010101
+Hasil decoded           : AAAAAAABCCCCCCDDEEEEE
+Decode sama dengan asli : True
+Ukuran sebelum kompresi : 168 bit
+Ukuran setelah kompresi : 45 bit
+Compression ratio       : 0.268
+Penghematan ukuran      : 73.21 %
+
+============================================================
+2. IMAGE COMPRESSION MENGGUNAKAN K-MEANS CLUSTERING
+============================================================
+Nama file gambar asli       : gambar.jpg
+Resolusi gambar             : 1536 x 1961
+Jumlah cluster warna K      : 16
+Ukuran gambar asli          : 564340 bytes
+Ukuran hasil PNG            : 350371 bytes
+Ukuran hasil JPG            : 418527 bytes
+Penghematan PNG             : 37.91 %
+Penghematan JPG             : 25.84 %
+File PNG disimpan sebagai   : hasil/compressed_kmeans_16_colors.png
+File JPG disimpan sebagai   : hasil/compressed_kmeans_16_colors.jpg
+
+============================================================
+3. ARITHMETIC CODING
+============================================================
+Probabilitas karakter:
+B : 0.14285714285714285
+A : 0.42857142857142855
+N : 0.2857142857142857
+$ : 0.14285714285714285
+
+Interval karakter:
+B : (0.0, 0.14285714285714285)
+A : (0.14285714285714285, 0.5714285714285714)
+N : (0.5714285714285714, 0.8571428571428571)
+$ : (0.8571428571428571, 1.0)
+
+Proses Encoding:
+Karakter B -> Low: 0.0, High: 0.14285714285714285
+Karakter A -> Low: 0.02040816326530612, High: 0.08163265306122448
+Karakter N -> Low: 0.0553935860058309, High: 0.07288629737609328
+Karakter A -> Low: 0.05789254477301124, High: 0.06538942107455226
+Karakter N -> Low: 0.06217647408817754, High: 0.06431843874576068
+Karakter A -> Low: 0.06248246903926084, High: 0.06340045389251076
+Karakter $ -> Low: 0.06326931319918934, High: 0.06340045389251076
+
+Data asli               : BANANA$
+Interval akhir low      : 0.06326931319918934
+Interval akhir high     : 0.06340045389251076
+Tag hasil encoding      : 0.06333488354585004
+Hasil decoding          : BANANA$
+Decode sama dengan asli : True
